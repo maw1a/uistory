@@ -6,12 +6,16 @@ const meta = {
 	component: TimeSelect,
 	parameters: { layout: "centered" },
 	tags: ["autodocs"],
-	argTypes: {},
+	argTypes: {
+		defaultValue: { control: "date" },
+	},
 } satisfies Meta<typeof TimeSelect>;
 export default meta;
 
 type Story = StoryObj<typeof meta>;
 
 export const Demo: Story = {
-	args: {},
+	args: {
+		defaultValue: new Date("2023-01-01T12:00:00"),
+	},
 };
